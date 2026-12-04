@@ -434,6 +434,7 @@ HTMLの `<details class="faq-item">` とJSON-LDの `FAQPage mainEntity` は**常
 | Daiichi（大一商会） | `Daiichi（大一商会）` |
 | 清龍ゲームジャパン | `清龍ゲームジャパン` |
 | SNT（新日テクノロジー） | `SNT` |
+| バルテック | `バルテック（BALTEC）` |
 
 > ※ 新メーカー追加時はこの表に随時追記する
 
