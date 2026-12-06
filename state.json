@@ -39,7 +39,7 @@
     "new-pulsar-sp4"
    ],
    "sentAt": "2026-12-05",
-   "reminderThreadId": "1a247f4c067a66f6"
+   "reminderThreadId": "1a24d1b3593dce6d"
   },
   {
    "pr": 58,
@@ -48,7 +48,7 @@
    "kind": "update",
    "machineId": "mahoako",
    "sentAt": "2026-12-05",
-   "reminderThreadId": "1a247f4c067a66f6"
+   "reminderThreadId": "1a24d1b3593dce6d"
   },
   {
    "pr": 59,
@@ -57,7 +57,7 @@
    "kind": "update",
    "machineId": "godzilla-vs-eva2",
    "sentAt": "2026-12-05",
-   "reminderThreadId": "1a247f4c067a66f6"
+   "reminderThreadId": "1a24d1b3593dce6d"
   }
  ],
  "machines": {
@@ -723,7 +723,8 @@
   "2026-12-04 承認待ち3件（#54〜#56、すべてopen・新しい返信なし）のため新しい変更案は作らず、催促メールを1通送信（thread 1a23da87e07beedc、pendingのreminderThreadIdを更新）。新台チェック・§7.4確認・未掲載追加は見送り",
   "2026-12-04 返信確認：催促スレッド(1a23da87e07beedc)に「承認」。PR #54（未掲載12機種追加）・#55（聖闘士星矢 黄金激闘 更新）・#56（ラグナドール 更新）をsquashマージ。#56はceiling.jsのコメント行のみ衝突→両方残して解消。Playwrightで変更14ページ（JSエラーなし・表表示・FAQ/JSON-LD一致）とTOP20件を確認。pendingを空に",
   "2026-12-05 新台なし（12/7・12/21予定）。§7.4確認9機種（lastChecked更新、うみんちゅ・Vivy・牙狼闇に未掲載情報→backlog）。更新PR #58 まほあこ・#59 ゴジエヴァ2、未掲載9機種追加PR #57（2024年3〜5月、新メーカー baltec）。承認依頼メール送信（thread 1a242db7dfbcf637）",
-  "2026-12-06 承認待ち3件（#57〜#59、すべてopen・未マージ）のため新しい変更案は作らず、催促メールを1通送信（thread 1a247f4c067a66f6、pendingのreminderThreadIdを更新）。新台チェック・§7.4確認・未掲載追加は見送り"
+  "2026-12-06 承認待ち3件（#57〜#59、すべてopen・未マージ）のため新しい変更案は作らず、催促メールを1通送信（thread 1a247f4c067a66f6、pendingのreminderThreadIdを更新）。新台チェック・§7.4確認・未掲載追加は見送り",
+  "2026-12-07 承認待ち3件（#57〜#59、すべてopen・未マージ）のため新しい変更案は作らず、催促メールを1通送信（thread 1a24d1b3593dce6d、pendingのreminderThreadIdを更新）。新台チェック・§7.4確認・未掲載追加は見送り"
  ],
  "updateBacklog": "2026-12-05時点の未着手情報（次回優先で更新案化）：うみんちゅ（DMM specials/5522 狙い目 BIG後650G〜/REG後430G〜等、1サイトのみ）、Vivy（一撃 l_vivy/0/ AT終了画面9種の示唆一覧、DMM specials/5605 全員集合画面）、牙狼闇（ちょんぼ 270768 12/3更新：ゴラドバトル・金色になれ初期勝利抽選・牙狼MODE書き換え率・CZ中超高確・設定変更後の狙い目改訂 40/70/380G 等）、獣王（なな徹1232/39335・39333）、サンブレイク（DMM 5095）、パリピ孔明（なな徹1222/39290）、ガンゲイル（なな徹天井到達率表のみ。なな徹内で設定変更時3回目ボーナスST/SJ表記矛盾）、星矢黄金（規定周期先決め数の表記2通り）。ハイハイシオサイRe：なな徹天井ページで32G/133G食い違い。"
 }
